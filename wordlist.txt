@@ -1,0 +1,13 @@
+
+mail
+www
+dev
+admin
+test
+api
+shop
+blog
+ftp
+remote
+vpn
+portal
